@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npx --version)",
+      "Bash(ng *)",
+      "Bash(npx ng *)",
+      "Bash(curl -s http://localhost:4200/)",
+      "Bash(npx kill-port *)"
+    ]
+  }
+}
